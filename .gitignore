@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Java compiled files
 *.class
 
@@ -14,3 +15,20 @@ target/
 .vscode/
 .idea/
 *.iml
+=======
+# Ignore compiled Java class files
+*.class
+
+# Ignore logs
+*.log
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.iml
+
+# Ignore build folders
+bin/
+out/
+target/
+>>>>>>> 6473663c4f1f62225fcf725cebb7a16c2a555997
