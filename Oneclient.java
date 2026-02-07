@@ -1,0 +1,47 @@
+import java.io.*;
+imort java.net.*;
+class OneClient extends Thread{
+	Socket as;
+	DataInputStream sin;
+	public OneClient(Socket s) throws Exception{
+		as=s;
+		sin=new DataInputStream(as.getInputStream());
+		sout=new DataOutputStream(as.getOutputStream());
+
+}
+  public void run(){
+  try{
+	String str="Welcome";
+	for(;;){
+		sout.writeUTF("From Server : " + str);
+		str=sin.readUTF();
+		if(str.equals("quit"))
+			break;
+		System.out.println("From Client : " + str)
+
+}
+}
+  catch(Exception e){
+	System.out.println(e);
+
+}
+}
+}
+class MServer{
+	public static void main(String args[]){
+		ServerSocket ss;
+		try{
+			ss=new ServerSocket(1234);
+			for(;;){
+				System.out.println("Server Waiting.........");
+				Socket as=as.accept();
+				System.out.println("Client Connected");
+				OneClient obj=new Oneclient(as);
+				obj.start();
+}
+}
+		catch(Exception e){
+			System.out.println("Error "+e);
+}
+}
+}
