@@ -1,7 +1,16 @@
-# Ignore compiled Java files
+# Java compiled files
 *.class
 
-# Ignore common build folders (optional but recommended)
+# External libraries / drivers
+oracle/
+*.jar
+
+# Build folders
 bin/
 out/
 target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
